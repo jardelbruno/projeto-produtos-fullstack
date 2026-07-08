@@ -1,0 +1,17 @@
+package com.example.jardel;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.autoconfigure.domain.EntityScan;
+import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
+
+@SpringBootApplication(scanBasePackages = "com.example.jardel")
+@EnableJpaRepositories(basePackages = "com.example.jardel.repository")
+@EntityScan(basePackages = "com.example.jardel.model")
+public class ProdutosApiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ProdutosApiApplication.class, args);
+	}
+
+}
